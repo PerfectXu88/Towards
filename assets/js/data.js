@@ -7,9 +7,9 @@ const SITE_META = {
   venue: "Arxiv preprint",
   year: "2026",
   authors: [
-    { name: "Chengkai Xu", url: "#" },
+    { name: "Chengkai Xu", url: "https://perfectxu88.github.io/" },
     { name: "Zihao Deng", url: "#" },
-    { name: "Jiaqi Liu", url: "https://jiaqiliu-aca.netlify.app/" },
+    { name: "Jiaqi Liu", url: "https://jiaaqiliu.github.io//" },
     {
       name: "Aijing Kong",
       url: "#"
@@ -32,13 +32,13 @@ const SITE_META = {
   buttons: [
     {
       label: "Paper PDF",
-      href: "assets/media/Platoon_V4.pdf",
+      href: "https://arxiv.org/abs/2408.09468",
       type: "primary",
       target: "_blank"
     },
     {
       label: "GitHub",
-      href: "https://github.com/PerfectXu88/towardssafeandrobust.github.io",
+      href: "https://perfectxu88.github.io/Towards/",
       type: "secondary",
       target: "_blank"
     },
@@ -46,7 +46,7 @@ const SITE_META = {
     { label: "Citation", href: "#citation", type: "secondary" }
   ],
   downloads: {
-    paper: "assets/media/Platoon_V4.pdf",
+    paper: "https://arxiv.org/abs/2408.09468",
     code: "#"
   }
 };
