@@ -4,7 +4,7 @@ const SITE_META = {
     "Towards Safe and Robust Autonomous Vehicle Platooning: A Self-Organizing Cooperative Decision-making Framework",
   subtitle:
     "Twin-World Safety-Enhanced Data-Model-Knowledge Triple-Driven Adaptive Cooperative Control",
-  venue: "Arxiv preprint",
+  venue: "IEEE Transactions on Vehicular Technology",
   year: "2026",
   authors: [
     { name: "Chengkai Xu", url: "https://perfectxu88.github.io/" },
