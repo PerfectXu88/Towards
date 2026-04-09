@@ -280,12 +280,17 @@ const VIDEOS = [
   }
 ];
 
-const BIBTEX = `@article{xu2025tricod,
-  title   = {Towards Safe and Robust Autonomous Vehicle Platooning: A Self-Organizing Cooperative Decision-making Framework},
-  author  = {Xu, Chengkai and Deng, Zihao and Liu, Jiaqi and Kong, Aijing and Tang, Yu and Huang, Chao and Hang, Peng},
-  journal = {IEEE Transactions on Vehicular Technology},
-  year    = {2025}
-}`;
+const BIBTEX = `@ARTICLE{xu2026tricod,
+  author={Xu, Chengkai and Deng, Zihao and Liu, Jiaqi and Kong, Aijing and Tang, Yu and Huang, Chao and Hang, Peng},
+  journal={IEEE Transactions on Vehicular Technology}, 
+  title={Towards Safe and Robust Autonomous Vehicle Platooning: A Self-Organizing Cooperative Decision-making Framework}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-14},
+  keywords={Aerospace engineering;Oscillators;Central Processing Unit;Circuits and systems;Electronic circuits;Radio access networks;Regional area networks;Electronic mail;Vehicular ad hoc networks;Radio frequency;Autonomous Vehicle Platooning;Deep Reinforcement Learning;Mixed Traffic Flows;Self-Organized Cooperative Decision-making},
+  doi={10.1109/TVT.2026.3681206}}
+`;
 
 window.SITE_META = SITE_META;
 window.ABSTRACT = ABSTRACT;
