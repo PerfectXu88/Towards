@@ -40,10 +40,10 @@
   }
 
   function toNumber(value) {
-    if (typeof value !== "string") return Number(value);
-    const normalized = value.replace(/[^0-9.+-]/g, "");
+    const normalized = String(value).trim();
+    if (!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(normalized)) return null;
     const parsed = Number(normalized);
-    return Number.isNaN(parsed) ? null : parsed;
+    return Number.isFinite(parsed) ? parsed : null;
   }
 
   function compareValues(a, b) {
@@ -131,7 +131,7 @@
     }
 
     methodVisual.innerHTML =
-      '<img src="' + frameworkFigure.mediaPath + '" alt="' + frameworkFigure.title + '">' +
+      '<img loading="lazy" decoding="async" src="' + frameworkFigure.mediaPath + '" alt="' + frameworkFigure.title + '">' +
       "<p><strong>" + frameworkFigure.id + ".</strong> " + frameworkFigure.caption + "</p>";
   }
 
@@ -295,9 +295,9 @@
         let media;
         if (video.status === "available") {
           media =
-            '<video controls preload="metadata">' +
+            '<video controls playsinline preload="metadata" aria-label="' + video.group + ': ' + video.title + '">' +
             '<source src="' + video.file + '" type="video/mp4">' +
-            "Your browser does not support HTML5 video." +
+            '<a href="' + video.file + '">Download the video</a>' +
             "</video>";
         } else {
           media = '<div class="figure-placeholder">Media pending release</div>';
@@ -320,15 +320,7 @@
 
   function wireDownloads() {
     byId("download-paper").href = SITE_META.downloads.paper;
-
-    ["download-code"].forEach(function (id) {
-      const element = byId(id);
-      if (!element) return;
-      element.addEventListener("click", function (event) {
-        event.preventDefault();
-        showToast("Resource is pending release.");
-      });
-    });
+    byId("download-code").href = SITE_META.downloads.code;
   }
 
   function wireCitation() {

@@ -1,0 +1,12 @@
+numpy
+scipy
+torch
+gymnasium>=0.29,<2
+pygame>=2.0
+pandas
+matplotlib
+imageio
+imageio-ffmpeg
+cloudpickle
+typing-extensions
+tqdm

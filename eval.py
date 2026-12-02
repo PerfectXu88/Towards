@@ -1,3 +1,5 @@
-'''
-The code will be released immediately after the paper is accepted!
-'''
+from TRICOD.experiments.evaluate import main
+
+
+if __name__ == "__main__":
+    main()

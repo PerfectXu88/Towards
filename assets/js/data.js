@@ -38,7 +38,7 @@ const SITE_META = {
     },
     {
       label: "GitHub",
-      href: "https://perfectxu88.github.io/Towards/",
+      href: "https://github.com/PerfectXu88/Towards",
       type: "secondary",
       target: "_blank"
     },
@@ -47,7 +47,7 @@ const SITE_META = {
   ],
   downloads: {
     paper: "https://arxiv.org/abs/2408.09468",
-    code: "#"
+    code: "https://github.com/PerfectXu88/Towards/tree/main/TRICOD"
   }
 };
 
@@ -89,7 +89,7 @@ const FIGURES = [
     title: "TriCoD Framework Overview",
     caption:
       "Two tightly coupled layers combine DRL-based adaptive decision-making and model-based control.",
-    mediaPath: "assets/media/framework.png",
+    mediaPath: "assets/images/framework.png",
     status: "available"
   }
 ];
@@ -218,64 +218,64 @@ const VIDEOS = [
   {
     group: "Software-in-the-loop (SIL)",
     title: "Human Interference",
-    file: "assets/media/sil_human_interference.mp4",
+    file: "assets/videos/sil/human-interference.mp4",
     note: "Adaptive response under unpredictable HDV interaction.",
     status: "available"
   },
   {
     group: "Software-in-the-loop (SIL)",
     title: "Traffic Accidents",
-    file: "assets/media/sil_traffic_accidents.mp4",
+    file: "assets/videos/sil/traffic-accidents.mp4",
     note: "Dynamic obstacle avoidance and safe platoon reconfiguration.",
     status: "available"
   },
   {
     group: "Software-in-the-loop (SIL)",
     title: "Fluctuations in Traffic Flow",
-    file: "assets/media/sil_fluctuations_in_traffic_flow.mp4",
+    file: "assets/videos/sil/traffic-flow-fluctuations.mp4",
     note: "Robust control under oscillatory traffic disturbances.",
     status: "available"
   },
   {
     group: "Hardware-in-the-loop (HIL)",
     title: "Human Interference",
-    file: "assets/media/hil_human_interference.mp4",
+    file: "assets/videos/hil/human-interference.mp4",
     note: "HIL verification with real-time control loop integration.",
     status: "available"
   },
   {
     group: "Hardware-in-the-loop (HIL)",
     title: "Traffic Accidents",
-    file: "assets/media/hil_traffic_accidents.mp4",
+    file: "assets/videos/hil/traffic-accidents.mp4",
     note: "Coordinated decision-control adaptation on HIL platform.",
     status: "available"
   },
   {
     group: "Hardware-in-the-loop (HIL)",
     title: "Fluctuations in Traffic Flow",
-    file: "assets/media/hil_fluctuations_in_traffic_flow.mp4",
+    file: "assets/videos/hil/traffic-flow-fluctuations.mp4",
     note: "Maintains safety and efficiency under unstable flow conditions.",
     status: "available"
   },
   {
     group: "Additional Scenarios",
     title: "On the Main Road of the Highway",
-    file: "assets/media/additional_main_road_highway.mp4",
-    note: "Additional scenario clip from towards_docs.",
+    file: "assets/videos/additional/highway-main-road.mp4",
+    note: "Platoon coordination on the highway main road.",
     status: "available"
   },
   {
     group: "Additional Scenarios",
     title: "On the Highway Ramps",
-    file: "assets/media/additional_highway_ramps.mp4",
-    note: "Additional scenario clip from towards_docs.",
+    file: "assets/videos/additional/highway-ramps.mp4",
+    note: "Platoon coordination around highway ramps.",
     status: "available"
   },
   {
     group: "Additional Scenarios",
     title: "Overtaking on a Two-way Single-lane Road",
-    file: "assets/media/additional_overtaking_two_way_single_lane.mp4",
-    note: "Additional scenario clip from towards_docs.",
+    file: "assets/videos/additional/two-way-overtaking.mp4",
+    note: "Overtaking on a two-way single-lane road.",
     status: "available"
   }
 ];

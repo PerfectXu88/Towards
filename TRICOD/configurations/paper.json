@@ -1,0 +1,309 @@
+{
+  "vehicle": {
+    "length": 5,
+    "width": 2,
+    "wheelbase": 2.5,
+    "maximum_speed": 40,
+    "maximum_acceleration": 3,
+    "maximum_deceleration": 6,
+    "maximum_steering": 0.6
+  },
+  "control": {
+    "cruise_speed": 30,
+    "speed_increment": 2,
+    "speed_gain": 1.6666666666666667,
+    "lateral_gain": 1.6666666666666667,
+    "heading_gain": 5.0,
+    "standstill_gap": 3,
+    "time_headway": 0.5,
+    "state_cost": [
+      1,
+      1
+    ],
+    "input_cost": 1
+  },
+  "traffic": {
+    "aggressive": {
+      "desired_speed": [
+        28,
+        33
+      ],
+      "time_headway": [
+        0.6,
+        1.0
+      ],
+      "minimum_gap": [
+        2,
+        4
+      ],
+      "acceleration": [
+        2.5,
+        3.0
+      ],
+      "comfortable_braking": [
+        3,
+        5
+      ],
+      "politeness": [
+        0,
+        0.1
+      ],
+      "lane_change_gain": [
+        0.1,
+        0.3
+      ],
+      "safe_braking": [
+        3,
+        5
+      ]
+    },
+    "neutral": {
+      "desired_speed": [
+        25,
+        30
+      ],
+      "time_headway": [
+        1.0,
+        1.5
+      ],
+      "minimum_gap": [
+        3,
+        5
+      ],
+      "acceleration": [
+        2,
+        3
+      ],
+      "comfortable_braking": [
+        2,
+        4
+      ],
+      "politeness": [
+        0.1,
+        0.3
+      ],
+      "lane_change_gain": [
+        0.2,
+        0.4
+      ],
+      "safe_braking": [
+        2,
+        4
+      ]
+    },
+    "conservative": {
+      "desired_speed": [
+        20,
+        27
+      ],
+      "time_headway": [
+        1.5,
+        2.0
+      ],
+      "minimum_gap": [
+        4,
+        7
+      ],
+      "acceleration": [
+        1,
+        2
+      ],
+      "comfortable_braking": [
+        2,
+        3
+      ],
+      "politeness": [
+        0.3,
+        0.6
+      ],
+      "lane_change_gain": [
+        0.3,
+        0.6
+      ],
+      "safe_braking": [
+        2,
+        3
+      ]
+    },
+    "braking_probability_per_second": 0.05,
+    "braking_duration": [
+      0.5,
+      2
+    ],
+    "braking_deceleration": [
+      3,
+      5
+    ],
+    "truck_probability": 0.0,
+    "service_probability": 0.0,
+    "truck_length": [
+      9.0,
+      14.0
+    ],
+    "truck_width": 2.5,
+    "truck_speed": [
+      18.0,
+      25.0
+    ],
+    "service_speed": [
+      8.0,
+      15.0
+    ]
+  },
+  "scenario": {
+    "lane_width": 4,
+    "platoon_origin": [
+      0,
+      100
+    ],
+    "platoon_spacing": [
+      8,
+      15
+    ],
+    "platoon_speed": [
+      25,
+      30
+    ],
+    "human_count": [
+      15,
+      30
+    ],
+    "traffic_window": [
+      -150,
+      500
+    ],
+    "human_speed": [
+      20,
+      30
+    ],
+    "slow_speed": [
+      5,
+      12
+    ],
+    "fast_speed": [
+      25,
+      33
+    ],
+    "slow_probability": 0.5,
+    "minimum_spawn_gap": 3,
+    "spawn_time_headway": 0.5,
+    "obstacle_count": [
+      1,
+      5
+    ],
+    "obstacle_distance": [
+      80,
+      250
+    ],
+    "refresh_interval": [
+      2,
+      5
+    ],
+    "refresh_count": [
+      1,
+      4
+    ],
+    "episode_duration": 60,
+    "completion_distance": 1000,
+    "lanes": 3,
+    "platoon_size": 3,
+    "frequency": 15,
+    "work_zone_length": [
+      40.0,
+      100.0
+    ],
+    "work_zone_spacing": [
+      8.0,
+      12.0
+    ],
+    "disabled_count": [
+      1,
+      3
+    ],
+    "debris_count": [
+      2,
+      6
+    ],
+    "training_scenarios": [
+      "human_interference",
+      "traffic_accident",
+      "flow_oscillation"
+    ]
+  },
+  "observation": {
+    "vision_distance": 150
+  },
+  "reward": {
+    "collision_weight": 200,
+    "lane_weight": 1,
+    "speed_weight": 50,
+    "acceleration_weight": 1,
+    "formation_weight": 3,
+    "headway_weight": 1,
+    "coordination_weight": 2,
+    "minimum_speed": 20,
+    "maximum_speed": 33,
+    "maximum_acceleration": 6,
+    "target_headway": 10
+  },
+  "safety": {
+    "prediction_steps": 30,
+    "clearance": 0,
+    "routine_safe_distance": 30,
+    "priority_noise": 0.001,
+    "collision_geometry": "circle"
+  },
+  "network": {
+    "hidden_sizes": [
+      128
+    ],
+    "architecture": "mlp",
+    "model_size": 128,
+    "attention_heads": 4,
+    "attention_layers": 2,
+    "expansion": 3,
+    "interaction_radius": 100.0,
+    "distance_scale": 100.0,
+    "speed_scale": 30.0,
+    "lane_scale": 4.0,
+    "risk_prior": true
+  },
+  "trust_region": {
+    "maximum_kl": 0.01,
+    "conjugate_gradient_steps": 10,
+    "conjugate_gradient_tolerance": 1e-10,
+    "damping": 0.1,
+    "backtracking_steps": 10,
+    "backtracking_ratio": 0.5,
+    "value_epochs": 10
+  },
+  "learning": {
+    "learning_rate": 0.0005,
+    "rollout_steps": 256,
+    "total_steps": 100000,
+    "value_weight": 1.0,
+    "entropy_weight": 0.01,
+    "minibatch_size": 128,
+    "discount": 0.8
+  },
+  "simulation": {
+    "substeps": 1,
+    "screen_width": 1200,
+    "screen_height": 300,
+    "scaling": 5.5,
+    "record_history": false,
+    "offscreen_rendering": true
+  },
+  "supervisor": {
+    "enabled": false,
+    "recovery_duration": 1.0,
+    "minimum_reconfiguration_duration": 0.5,
+    "clearance_hysteresis": 10.0,
+    "critical_ttc": 3.0,
+    "critical_headway": 0.6,
+    "lateral_tolerance": 0.3,
+    "heading_tolerance": 0.06,
+    "speed_spread_tolerance": 3.0,
+    "verify_maintenance": true
+  }
+}
